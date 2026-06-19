@@ -4,7 +4,7 @@ secret = random.randint(1, 100)
 attempts = 0
 
 while True:
-    guess = int(input('Угадайте число от 1 до 100: '))
+    guess = int(input('Угадайте число от 1 до 100! У тебя есть 10 попыток: '))
     if attempts >= 9:
         print('Попытки кончились!')
         break
